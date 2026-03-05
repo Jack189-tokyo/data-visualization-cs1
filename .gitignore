@@ -1,0 +1,25 @@
+# VS Code IDE folder
+.vscode/
+
+# Python virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+
+# Generated output files
+*.png
